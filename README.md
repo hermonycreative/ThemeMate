@@ -7,9 +7,9 @@ The public home for ThemeMate documentation and release notes.
 - [Documentation](DOCUMENTATION.md)
 - [Changelog](CHANGELOG.md)
 
-## Work in progress
+## Project resources
 
-This space is being prepared. Documentation and changelog entries will be added here.
+The [changelog](CHANGELOG.md) contains the recorded version history through v1.2.2, including earlier development versions. The documentation is being prepared.
 
 This repository contains documentation and release information only. The ThemeMate add-on source code and installation files are not included.
 
