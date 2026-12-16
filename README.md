@@ -4,6 +4,7 @@
 
 The public home for ThemeMate documentation and release notes.
 
+- [Get ThemeMate on Gumroad](https://hermonycreative.gumroad.com/l/thememate)
 - [Documentation](DOCUMENTATION.md)
 - [Changelog](CHANGELOG.md)
 
