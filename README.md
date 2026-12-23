@@ -1,5 +1,7 @@
 # ThemeMate
 
+![ThemeMate — A Theme Suite for Blender](thememate-title.png)
+
 **A Theme Suite for Blender.**
 
 The public home for ThemeMate documentation and release notes.
