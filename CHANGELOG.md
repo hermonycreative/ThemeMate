@@ -7,7 +7,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 [Documentation](DOCUMENTATION.md) · [ThemeMate](README.md)
 
-Latest entries: [v1.2.2](#v122) · [v1.2.1](#v121) · [v1.2.0](#v120)
+Latest entries: [v1.3.0](#v130) · [v1.2.2](#v122) · [v1.2.1](#v121)
 
 All notable changes to this project are documented in this file.
 *Based on available personal notes.*
@@ -29,6 +29,22 @@ merged 5.x panel colors. The converter fills them from the old per-editor panel 
 were chosen by hand, color by color, rather than coming out of one general rule.
 
 ---
+
+## v1.3.0
+
+### Added
+- **Publisher, Max. Blender:** A new optional setting below Min. Blender. Tick "Set a Max. Blender" and pick the newest Blender that may install 
+  the theme (e.g. 5.2 means every 5.2.x). Left unticked, nothing changes. Blender refuses themes that do not fit the running version, ThemeMate's installer
+  does not: the theme still installs through ThemeMate on any Blender.
+
+### Fixed
+- **Browser, Extension install:** A theme whose Blender limit ends right at your Blender (a maximum of 5.3.0 on Blender 5.3.0, for example) was not
+  unlocked and the install did nothing. It installs now.
+- **Quick Tweaks, Brightness, Tint and Desaturate:** A few backgrounds did not move with the sliders: the Panel Outline (Blender 5.x), the Asset
+  Shelf and the channel list backgrounds, and in Blender 4.x the sub panel colors of the 3D Viewport, Image Editor, Top Bar and Status Bar.
+  They follow now.
+- **Quick Tweaks, Protect Text Legibility and Desaturate (before Blender 5.3):** The text in the editor headers is nudged and muted together with the
+  other texts. Before, it kept its color while everything around it changed.
 
 ## v1.2.2
 
@@ -595,3 +611,4 @@ your theme and saved it with Blender's own theme menu. No editor, no switcher ye
 
 HERMONY / L4vill3
 hermonycreative@gmail.com
+
